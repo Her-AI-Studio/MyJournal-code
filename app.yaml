@@ -1,0 +1,7 @@
+name: MyJournal
+description: "A lightweight journal: write entries and save them locally on the board."
+ports: []
+bricks:
+- arduino:dbstorage_sqlstore: {}
+- arduino:web_ui: {}
+icon: 😀
